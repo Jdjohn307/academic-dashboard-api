@@ -21,7 +21,7 @@ gem "jbuilder"
 # Useful for APIs to structure output and include relationships.
 # Docs: https://github.com/rails-api/active_model_serializers
 # Gem:  https://rubygems.org/gems/active_model_serializers
-gem "active_model_serializers", "~> 0.10.15"
+gem "active_model_serializers", "~> 0.10.16"
 
 # JSON:API support for Rails controllers — provides request/response formatting, error handling, and integration with jsonapi-serializer.
 # Follows the JSON:API spec: https://jsonapi.org/
